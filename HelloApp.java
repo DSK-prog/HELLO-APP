@@ -1,14 +1,14 @@
-import java.util.Scanner;
-
 public class HelloApp {
+
     public static void main(String[] args) {
 
-        try (Scanner sc = new Scanner(System.in)) {
+        String names = "World";
 
-            System.out.print("Enter your name: ");
-            String name = sc.nextLine();
-
-            System.out.println("Hello, " + name + "!");
+        // If arguments are provided
+        if (args.length > 0) {
+            names = String.join(", ", args);
         }
+
+        System.out.println("Hello, " + names + "!");
     }
 }
